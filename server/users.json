@@ -1,1 +1,11 @@
-[{"id":"095ea46e-f367-405a-bbc7-37c06db9fd74","username":"andria","email":"andria@gmail.com","password":"$2b$10$5ZUC271ABB7A1BO8aJMNoOibmqt.2IqE4HnvwJIKmDERfqMh6rMDC","groups":["04c7ea4a-b11a-4b3a-b20f-2bab85be1ff3","b982c47a-480b-4fdb-b5af-3289d612bf61","ebf9e0d8-532d-43b8-8ce4-6bdc771eb9a7"]},{"id":"c77e6a63-f6e7-4181-a8fb-483669839bca","username":"andria1","email":"andria1@gmail.com","password":"$2b$10$yMQHTk6IHkVDV1Y0JAIfSeaGS/C8D6HJvwGTuzo4cv7zhkbFH/UHO","groups":[]},{"id":"216550e9-bd6f-4115-9061-9ce9a4545ab8","username":"andri","email":"andri@gmail.com","password":"$2b$10$xK31tFE9.1AzFN8IgPpQ1OD7VVeD5g17Z1fTIdOWVBWmUdBfeuGQ.","groups":[]},{"id":"022fd903-0e88-4be3-8b24-705528e6ddbd","username":"wuwureckx","email":"wuwur@gmail.com","password":"$2b$10$NVdjNhk0dDKtxrzulZUoxuonI5nGULCGh2HxpnNQFKfbcITFw8Pye","groups":[]},{"id":"2cf8686b-218a-49e5-9261-eb442c813c69","username":"andria12","email":"andria14@gmail.com","password":"$2b$10$8IsKXTrOG1LDU9KK32KxtOpBGaqh9.Kk8zK6TKPQz5LK71BIpVnIe","groups":[]},{"id":"dbf5603e-d105-4761-8c37-a3527d14f813","username":"andria123","email":"andria123@gmail.com","password":"$2b$10$oqKevFuOtCTtGSjLSalW1.hni7lGzZRfMEK8gw4m.OaomqqGAnySO","groups":[]}]
+[
+    {
+        "id": "095ea46e-f367-405a-bbc7-37c06db9fd74",
+        "username": "andria",
+        "email": "andria@gmail.com",
+        "password": "$2b$10$5ZUC271ABB7A1BO8aJMNoOibmqt.2IqE4HnvwJIKmDERfqMh6rMDC",
+        "groups": [
+            "04c7ea4a-b11a-4b3a-b20f-2bab85be1ff3"
+        ]
+    }
+]
